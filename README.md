@@ -9,7 +9,12 @@ Supported platforms:
 - Linux
 - macOS
 - Windows
-- Android
+
+> **This is the DarkFlippers fork, used by qUnleashed.** It drops the
+> Android platform: qUnleashed reaches USB on Android through `usb_serial`
+> and never loads libserialport there, and upstream's Android build calls
+> `jcenter()`, which Gradle 9 removed. The `qunleashed` branch holds the
+> changes; `main` follows upstream.
 
 ## Usage
 
