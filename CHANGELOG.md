@@ -1,3 +1,8 @@
+## 0.6.0+qunleashed.1
+* Drop the Android platform. Its Gradle build called `jcenter()`, which Gradle 9
+  removed, and every app depending on this plugin built it for Android whether
+  or not it used it there.
+
 ## 0.6.0
 * Add support to Flutter 3.29.0
 * Minor fixes
